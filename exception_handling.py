@@ -15,8 +15,27 @@
 # except ValueError as msg:
 #     print(msg)
 
+# try:
+#     n = [10, 20, 30]
+#     print(n[5])
+# except IndexError:
+#     print("Invalid index, use correct index range")
+
+# try:
+#     a = int(input("a = "))
+#     b = int(input("b = "))
+#     c = a/b
+#     print(c)
+# except IndentationError as msg:
+#     print(msg)
+    
+# finally:
+#     print("something went wrong")
+
 try:
-    n = [10, 20, 30]
-    print(n[5])
-except IndexError:
-    print("Invalid index, use correct index range")
+    print(10/0)
+    print("try block")
+except:
+    print("")
+finally:
+    print("")
