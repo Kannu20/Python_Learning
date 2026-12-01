@@ -32,10 +32,60 @@
 # finally:
 #     print("something went wrong")
 
-try:
-    print(10/0)
-    print("try block")
-except:
-    print("")
-finally:
-    print("")
+# try:
+#     print(10/0)
+#     print("try block")
+# except:
+#     print("")
+# finally:
+#     print("")
+
+# try:
+#     print("outer try")
+
+
+# try:
+#     print(10/0)
+#     print("statement - 1")
+# except ValueError as msg:
+#     print("statement 2")
+    
+# print("statement 3")
+
+# try:
+#     balance = 5000
+#     withdraw = int(input("Enter amount to withdraw = "))
+#     if withdraw > balance:
+#         raise Exception("Insufficient balance")
+#     elif withdraw < 0:
+#         raise Exception("Invalid amount")
+#     else:
+#         print("Remaining balance = ", balance - withdraw)
+    
+# except Exception as msg:
+#     print(msg)
+    
+# finally:
+#     print("thanks for visiting")
+
+class TooYoungException(Exception):
+    def __init__(self, msg):
+        super().__init__(msg)
+        self.msg = msg
+
+class TooOldException(Exception):
+    def __init__(self, msg):
+        super().__init__(msg)
+        self.msg = msg
+
+try:       
+    age = int(input("Enter your age = "))
+    if age < 18:
+        raise TooYoungException("You are too young to vote")
+    elif age > 70:
+        raise TooOldException("You are too old to vote")
+    else:
+        print("You are eligible to vote")
+        
+except (TooYoungException, TooOldException) as msg:
+    print(msg)
