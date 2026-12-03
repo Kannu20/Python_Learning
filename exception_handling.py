@@ -68,24 +68,26 @@
 # finally:
 #     print("thanks for visiting")
 
-class TooYoungException(Exception):
-    def __init__(self, msg):
-        super().__init__(msg)
-        self.msg = msg
+# class TooYoungException(Exception):
+#     def __init__(self, msg):
+#         super().__init__(msg)
+#         self.msg = msg
 
-class TooOldException(Exception):
-    def __init__(self, msg):
-        super().__init__(msg)
-        self.msg = msg
+# class TooOldException(Exception):
+#     def __init__(self, msg):
+#         super().__init__(msg)
+#         self.msg = msg
 
-try:       
-    age = int(input("Enter your age = "))
-    if age < 18:
-        raise TooYoungException("You are too young to vote")
-    elif age > 70:
-        raise TooOldException("You are too old to vote")
-    else:
-        print("You are eligible to vote")
+# try:       
+#     age = int(input("Enter your age = "))
+#     if age < 18:
+#         raise TooYoungException("You are too young to vote")
+#     elif age > 70:
+#         raise TooOldException("You are too old to vote")
+#     else:
+#         print("You are eligible to vote")
         
-except (TooYoungException, TooOldException) as msg:
-    print(msg)
+# except (TooYoungException, TooOldException) as msg:
+#     print(msg)
+
+a = int("Abc")

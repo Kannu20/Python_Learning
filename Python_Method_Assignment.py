@@ -521,11 +521,65 @@ student = {"name": "Amit", "age": 20, "course": "BCA"}
 
 # 55 Use copy() to copy a dictionary and clear() to empty the original. Check that the copy is still safe.
 
-student = {"name": "Amit", "age": 20, "course": "BCA"}
+# student = {"name": "Amit", "age": 20, "course": "BCA"}
 
-new = student.copy()
+# new = student.copy()
 
-student.clear()
+# student.clear()
 
-print("Original dictionary:", student)
-print("Copied dictionary:", new)
+# print("Original dictionary:", student)
+# print("Copied dictionary:", new)
+
+# Section G: Mixed Practice (Bonus)
+
+# 56 Write a program that takes a list of numbers, removes duplicates using a set, sorts the result, and prints it.
+
+# nums = [1, 3, 3, 3, 5, 4, 5, 2]
+
+# unique = set(nums)
+# sorted = sorted(unique)
+
+# print(sorted)
+
+# 57 Count how many times each character appears in the string "programming" using a dictionary and the get() method
+
+# s = "programming"
+
+# chr_count = {}
+# for char in s:
+#     chr_count[char] = chr_count.get(char, 0) + 1
+    
+# print(chr_count)
+
+# 58 Write a program to find the common elements and the unique elements between two lists using set methods.
+
+# l1 = [1, 2, 3, 4, 5]
+# l2 = [4, 5, 6, 7, 8]
+
+# set1 = set(l1)
+# set2 = set(l2)
+
+# common_elements = set1 & set2 # or set1.intersection(set2)
+# unique_elements = set1.symmetric_difference(set2) # or set1 ^ set2
+
+# print("Common elements:", common_elements)
+# print("Unique elements:", unique_elements)
+
+# 59 Given two lists keys = ["name", "age", "city"] and values = ["Riya", 21, "Delhi"], create a dictionary from them.
+
+# keys = ["name", "age", "city"]
+# values = ["Riya", 21, "Delhi"]
+
+# dict = dict(zip(keys, values))
+# print(dict)
+
+# 60 Complete the table: write which of str, list, tuple, set, dict is ordered, mutable, and allows duplicate elements. Give one example of each.
+# -----------------------------------------------
+# | Type | Ordered | Mutable | Allows Duplicates|
+# |------|---------|---------|------------------|
+# | str  | Yes     | No      | Yes              |
+# | list | Yes     | Yes     | Yes              |
+# | tuple| Yes     | No      | Yes              |
+# | set  | No      | Yes     | No               |
+# | dict | Yes     | Yes     | No               |
+# -----------------------------------------------
