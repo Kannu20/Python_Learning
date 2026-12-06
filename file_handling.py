@@ -41,3 +41,55 @@
 # with open("main.txt","w") as f:
 #     f.write("Hello\n")
 #     f.write("How are you\n")
+
+# data = "my name is kannu"
+# f = open("demo4.txt","w")
+# f.write(data)
+# f.close()
+# with open("demo4.txt","w+") as f:
+#     print("current cursor position: ",f.tell())
+#     txt = f.read()
+#     print(txt)
+#     print("Current cursor position", f.tell())
+#     f.seek(11)
+#     print("Current cursor position", f.tell())
+#     f.write("vipul")
+#     f.seek(0)
+#     txt = f.read()
+#     print("Data after modification")
+#     print(txt)
+
+# output 
+# current cursor position:  0
+
+# Current cursor position 0
+# Current cursor position 11
+# Data after modification
+# vipul
+
+
+data = "my name is kannu"
+f = open("demo4.txt","w")
+f.write(data)
+f.close()
+with open("demo4.txt","r+") as f:
+    print("current cursor position: ",f.tell())
+    txt = f.read()
+    print(txt)
+    print("Current cursor position", f.tell())
+    f.seek(11)
+    print("Current cursor position", f.tell())
+    f.write("vipul")
+    f.seek(0)
+    txt = f.read()
+    print("Data after modification")
+    print(txt)
+
+# output
+# current cursor position:  0
+# my name is kannu
+# Current cursor position 16
+# Current cursor position 11
+# Data after modification
+# my name is vipul
+
