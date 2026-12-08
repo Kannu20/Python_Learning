@@ -227,3 +227,229 @@
 # print(num1 >= num2)
 
 # Q23. Take an age from the user. Using logical operators (and, or, not), check whether the age is between 18 and 60 and print True or False.
+
+# age = int(input("Enter age = "))
+
+# if age > 18 and age < 60:
+#     print("True")
+# else:
+#     print("False")
+
+# Q24. Start with x = 10. Use the assignment operators +=, -=, *=, /=, //=, %=, **= one after another and print x after each step. 
+
+# x = 10
+# x += 10
+# print(x)
+# x -= 10
+# print(x)
+# x *= 10
+# print(x)
+# x /= 10
+# print(x)
+# x //= 10
+# print(x)
+# x %= 10
+# print(x)
+# x **= 10
+# print(x)
+# Q25. Create a list [10, 20, 30, 40]. Take a number from the user and check whether it is present using the membership operators in and not in.
+# l = [10, 20, 30, 40]
+# num = int(input("Enter num = "))
+
+# if num in l:
+#     print("True")
+# else:
+#     print("False")
+
+# if num not in l:
+#     print("True")
+# else:
+#     print("False")
+
+# Q26. Create a = [1, 2, 3], b = [1, 2, 3] and c = a. Compare them using the identity operators is and is not, and also with ==. Write why a is b is False as a comment.
+
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+
+
+# print(a == b)
+# print(a == c)
+# print(b == c)
+
+
+# print(a is b)
+# print(a is c)
+# print(b is c)
+
+# print(a is not b)
+# print(a is not c)
+# print(b is not c)
+
+
+# a is b return false because both list have the same values but diff. object in memory
+
+# Q27. Take two numbers and print the result of the bitwise operators &, |, ^, <<, >>. 
+# num1 = int(input("Enter num1 = "))
+# num2 = int(input("Enter num2 = "))
+# print(num1 & num2)
+# print(num1 | num2)
+# print(num1 ^ num2)
+# print(num1 << num2)
+# print(num1 >> num2)
+# Q28. Take a number from the user and find whether it is even or odd using the % operator.
+# num1 = int(input("Enter num1 = "))
+
+# if num1 % 2 == 0:
+#     print("it is even")
+# else:
+#     print("it is odd")
+# Q29. Take principal, rate and time from the user and calculate the simple interest using arithmetic operators.
+
+# P = int(input("Enter P = "))
+# R = int(input("Enter R = "))
+# T = int(input("Enter T = "))
+
+# SI = (P*R*T)/100
+# print(SI)
+
+# Q30. Find the output of the following expression by hand first, then run it. Then add brackets to change the answer. Write a comment on operator precedence: result = 10 + 5 * 2 ** 2 // 3
+
+# output will be 16 because power have first priority in it then floor division then multiply then addition
+# result = 10 + 5 * 2 ** 2 // 3
+# print(result)
+
+# if we add bracket then firstly bracket will execute
+
+# result = (10 + 5) * 2 ** 2 // 3
+# print(result)
+
+# Q31. Take three numbers from the user and find the largest of them using comparison and logical (and) operators.
+
+# num1 = int(input("Enter num1 = "))
+# num2 = int(input("Enter num2 = "))
+# num3 = int(input("Enter num3 = "))
+
+# if num1 > num2 and num1 > num3:
+#     print("num1 is greater")
+    
+# elif num2 > num3:
+#     print("num2 is greater")
+    
+# else:
+#     print("num3 is greater")
+
+
+# Section E: Type Casting (Q32 to Q40)
+
+# Q32. Take two numbers using input() and print their sum. First without type casting (observe the output), then with int(). Write what you observe as a comment.
+
+# num1 = input("Enter num1 = ")
+# num2 = input("Enter num2 = ")
+
+# num1 = int(input("Enter num1 = "))
+# num2 = int(input("Enter num2 = "))
+
+# sum = num1 + num2
+# print(sum)
+
+# if i don't use type casting so both numbers are treated as a string and they concate eg. num1 = "10" , num2 = "12" num1 and num2 is treated like this their sum will be 1112 
+
+# Q33. Convert the following and print the type of each result: 
+# a) int("100")   b) float("3.5")   c) str(50)
+# d) int(9.99)    e) float(10)
+
+# a = int("100")
+# print(a, type(a))
+
+# b = float("3.5")
+# print(b, type(b))
+
+# c = str(50)
+# print(c, type(c))
+
+# d = int(9.99)
+# print(d, type(d))
+
+# e = float(10)
+# print(e, type(e))
+
+# Q34. Convert these values to bool and print the results. Write which values give False as a comment: 0, 1, "", "Hello", [], [1, 2], 0.0, None
+
+# print(bool(0)) # 0 give false
+# print(bool(1)) 
+# print(bool("")) # "" give false
+# print(bool("Hello")) 
+# print(bool([])) # [] give false
+# print(bool([1,2]))
+# print(bool(0.0)) # 0.0 give false
+# print(bool(None)) # None will give false
+
+# Q35. Convert the string "Python" into a list, a tuple and a set using list(), tuple() and set(). Print the results.
+
+# s = "Python"
+# print(type(s))
+
+# s = list(s)
+# print(s)
+# print(type(s))
+
+# s = tuple(s)
+# print(s)
+# print(type(s))
+
+# s = set(s)
+# print(s)
+# print(type(s))
+
+# Q36. Convert the list ["1", "2", "3"] into a list of integers using a loop. Then convert the list [1, 2, 3] into a tuple and a set.
+
+# a = ["1", "2", "3"]
+
+# result = []
+
+# for i in a:
+#     result.append(int(i))
+
+# print(result)
+
+# Q37. Run int("3.5") and observe the error. Write the error as a comment and fix it using int(float("3.5")).
+
+# print(int("3.5"))
+
+# It will give ValueError: invalid literal for int() with base 10: '3.5' because we can't convert string in floating format into int
+
+# print(float("3.5"))
+
+# Q38. Convert the number 25 into binary, octal and hexadecimal using bin(), oct() and hex(). Also convert the string "1010" from binary to decimal using int("1010", 2).
+
+# num = 25
+# print(bin(num))
+# print(oct(num))
+# print(hex(num))
+
+# print(int("1010",2))
+
+# Q39. Convert the number 65 into a character using chr() and the character "A" into its number using ord().
+
+# num = 65
+
+# chr = chr(num)
+# print(chr)
+
+# ord = ord(chr)
+# print(ord)
+
+# Q40. Take name, age and salary from the user using correct type casting (str, int, float). Add a 10% bonus to the salary and print a proper sentence. Handle wrong input using try-except (ValueError).
+
+try:
+    name = input("Enter name = ")
+    age = int(input("Enter age = "))
+    salary = float(input("Enter salary = "))
+    
+    bonus = salary * 10/100
+    total = salary + bonus
+    print(f"{name} is {age} years old and his salary is {salary}")
+    
+except ValueError as msg:
+    print(msg)
