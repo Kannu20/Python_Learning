@@ -372,19 +372,21 @@
 
 # Q15. Write a nested try-except-finally program. The inner try takes an integer input (handle ValueError). The outer try divides 100 by that number (handle ZeroDivisionError). Add a finally in both blocks.
 
-# try:
-#     try:
-#         num = int(input("Enter num = "))
-#     except ValueError as msg:
-#         print(msg)
-#     finally:
-#         print("Inner finally")
+try:
+    try:
+        num = int(input("Enter num = "))
+    except ValueError as msg:
+        print(msg)
+    else:
+        print(100 / num) 
+    finally:
+        print("Inner finally")
     
-#     print(100 / num)
-# except ZeroDivisionError as msg:
-#     print(msg)
-# finally:
-#     print("Outer Finally")
+    
+except ZeroDivisionError as msg:
+    print(msg)
+finally:
+    print("Outer Finally")
 
 # Q16. Write a nested try-except where the inner except does not match the error, so the outer except handles it. Print messages to show the flow.
 
