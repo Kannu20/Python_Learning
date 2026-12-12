@@ -20,7 +20,6 @@
 # print(s1['name'])
 
 import json
-
 student = {
     "name": "Kannu",
     "age": 22,
@@ -28,7 +27,7 @@ student = {
 }
 
 with open("student.json", "w") as file:
-    json.dump(student, file, indent=4)
+    json.dump(student, file)
 
 print("Data saved successfully")
 

@@ -661,3 +661,20 @@
 # print(t.a)
 # print(Test.a)
 
+# l1 = [1,2,3]
+# l2 = [10, 20]
+
+# res = {i+j for i in l2 for j in l1}
+# print(res)
+
+class Student:
+    __slots__ = ("name","age")
+    def __init__(self,name,age):
+        self.name = name
+        self.age = age
+        
+s1 = Student("om",21)
+s1.city = "goa"
+print(s1.name)
+print(s1.age)
+print(s1.city)
