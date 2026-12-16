@@ -667,14 +667,136 @@
 # res = {i+j for i in l2 for j in l1}
 # print(res)
 
-class Student:
-    __slots__ = ("name","age")
-    def __init__(self,name,age):
-        self.name = name
-        self.age = age
+# class Student:
+#     __slots__ = ("name","age")
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
         
-s1 = Student("om",21)
-s1.city = "goa"
-print(s1.name)
-print(s1.age)
-print(s1.city)
+# s1 = Student("om",21)
+# s1.city = "goa"
+# print(s1.name)
+# print(s1.age)
+# print(s1.city)
+
+# class student:
+#     def __init__(self,marks):
+#         self.__marks = marks
+        
+#     @property
+#     def marks(self):
+#         return self.__marks
+    
+#     @marks.setter
+#     def marks(self,value):
+#         if value >= 0 and value <= 100:
+#             self.__marks = value
+            
+#         else:
+#             print("Invalid Marks")
+# s1 = student(80)
+# s1.marks = 960 # here if you don't use print then setter automatically print the result which doesn't meet the condition like s1.marks = 960 does not match condition if value >= 0 and value <= 100: self.__marks = value so it print invalid marks, if the condition matches then it will store the result in memory when we want to print the result it will print it.
+# print(s1.marks)
+
+
+# class student:
+#     name = "Kannu"
+    
+#     def __init__(self, m1, m2, m3):
+#         self.m1 = m1
+#         self.m2 = m2
+#         self.m3 = m3
+        
+#     def avg(self):
+#         print((self.m1 + self.m2 + self.m3)/3)
+        
+#     @classmethod
+#     def m4(cls):
+#         print(cls.name)
+        
+# s1 = student(78, 89, 49)
+# s2 = student(83, 92, 29)
+
+# s1.avg()
+# s2.avg()
+
+# s1.m4()
+
+# class Test:
+#     a = 100
+    
+#     def  __init__(self):
+#         print("Inside the constructor")
+#         print(self.a)
+#         print(Test.a)
+        
+#     def m1(self):
+#         print("Inside the method")
+#         print(self.a)
+#         print(Test.a)
+#     @classmethod
+#     def m2(cls):
+#         print("Inside the class method")
+#         print(cls.a)
+#         print(Test.a)
+        
+#     @staticmethod   
+#     def m3():
+#         print("Inside the static method")
+#         print(Test.a)
+        
+# t = Test()
+# t.m1()
+# t.m2()
+# t.m3()
+
+# print("Outside of the class")
+# print(t.a)
+# print(Test.a)
+
+
+# class car:
+#     def __init__(self):
+#         self.__updatesoftware()
+        
+#     def __updatesoftware(self):
+#         print("car software updating...")
+        
+# c = car()
+# c._car__updatesoftware()
+
+
+# class Sound:
+#     def animal(self):
+#         print("Animal Sounds")
+    
+# class Dog(Sound):
+#     def puppy(self):
+#         print("Puppy sound pee pee..")
+    
+# class Cat(Sound):
+#     def kiten(self):
+#         print("Kiten sounds meow meow--")
+        
+# d = Dog()
+# d.animal()
+# d.puppy()
+
+# print(isinstance(Sound,Dog))
+
+# c = Cat()
+# d.animal()
+# c.kiten()
+
+
+# nums = [1,2,3,45,6]
+
+# print(max(nums))
+
+nums1 = [1, 2, 3, 4, 5]
+
+nums2 = [1, 2, 7]
+
+nums3 = nums1 + nums2
+nums3 = list(set(nums3))
+print(sorted(nums3), type(nums3))

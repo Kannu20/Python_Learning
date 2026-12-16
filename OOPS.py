@@ -305,8 +305,6 @@
         
 #     def display_branch(self):
 #         print("Branch code is: ", self.bcode)
-        
-        
 # class name(branch):
 #     def get_branch_name(self):
 #         self.bname = input("branch name: ")
