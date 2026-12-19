@@ -128,3 +128,4 @@ Q25. What is a foreign key? Why can't you DROP the students table first when enr
 ans. foregin key is used to establish relationship between two table like we have done with students and enrollments,
      we can't drop student table first because it will give frogein key constraints error because we have to first delete child table
      of column table that we make foregin key after that we can delete parent table
+
