@@ -120,7 +120,7 @@ def update_record(cur, conn, table_name):
     new_val = input(f"{target_col} new value: ")
 
     where_col = input("Condition column (e.g., id / roll_no): ").strip()
-    where_val = input(f"{where_col} value which you want to update: ")
+    where_val = input(f"{where_col} value you want to update: ")
 
     sql = f"UPDATE `{table_name}` SET `{target_col}` = %s WHERE `{where_col}` = %s"
     try:

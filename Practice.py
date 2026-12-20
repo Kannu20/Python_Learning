@@ -793,10 +793,17 @@
 
 # print(max(nums))
 
-nums1 = [1, 2, 3, 4, 5]
+# nums1 = [1, 2, 3, 4, 5]
 
-nums2 = [1, 2, 7]
+# nums2 = [1, 2, 7]
 
-nums3 = nums1 + nums2
-nums3 = list(set(nums3))
-print(sorted(nums3), type(nums3))
+# nums3 = nums1 + nums2
+# nums3 = list(set(nums3))
+# print(sorted(nums3), type(nums3))
+
+try:
+    print("try block")
+except:
+    print("except block")
+finally:
+    print("finally block")
