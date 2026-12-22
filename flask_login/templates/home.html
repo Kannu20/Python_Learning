@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="page">
+    <section class="login-card">
+      <div class="logo">✓</div>
+
+      <p class="eyebrow">DASHBOARD</p>
+      <h1>You’re signed in</h1>
+      <p class="subtitle">Logged in as {{ email }}</p>
+
+      <form method="POST" action="{{ url_for('logout') }}">
+        <button class="login-button" type="submit">
+          Log out <span>→</span>
+        </button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
