@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+</head>
+<body>
+
+    <h1>A person is eligible for vote or not</h1>
+    {% if age >= 18 %}
+    <h3>This is eligible for the vote and his age is {{age}}</h3>
+    {% else %}
+    <h3>This is not eligible for the vote and his age is {{age}}</h3>
+    {% endif %}
+</body>
+</html>
